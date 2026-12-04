@@ -32,7 +32,7 @@ This project automatically tracks and curates trending repositories from GitHub 
 
 ## 📈 Latest Trending Repositories
 
-Last update: 2026-12-03
+Last update: 2026-12-04
 
 <details>
 <summary>ℹ️ How to Use This Repository</summary>
@@ -47,24 +47,24 @@ Last update: 2026-12-03
 
 | **Title** | **Description** | **Language** | **Summary** | **Tags** | **Stars Count** |
 | --- | --- | --- | --- | --- | --- |
-| **[nvdriver](https://github.com/QuixiAI/nvdriver)** |  | Rust |  |  | 5589 |
-| **[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python |  | <details><summary>ccpa,...</summary><p>ccpa, cli, data-brokers, data-deletion, gdpr, lgpd, mcp, mcp-server, opt-out, personal-data, pipeda, privacy, privacy-tools, python</p></details> | 4069 |
-| **[foxhound](https://github.com/readmet3xt-lab/foxhound)** | A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files. | Rust |  |  | 3243 |
-| **[Captae](https://github.com/sol1560/Captae)** | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | Rust |  | <details><summary>brows...</summary><p>browser-extension, downloader, mcp, media-library, rust, tauri, video-downloader, yt-dlp</p></details> | 1769 |
-| **[Reims-Go](https://github.com/Nwflower/Reims-Go)** | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 | Go |  | <details><summary>golan...</summary><p>golang, gpu-acceleration, macos, qemu, reims-vgpu, virtual-machine, vulkan, wails, whpx, windows</p></details> | 1758 |
-| **[tdl-next](https://github.com/beautifulrem/tdl-next)** | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | Rust |  | <details><summary>cli, ...</summary><p>cli, downloader, file-transfer, mtproto, ratatui, resumable-download, rust, tdl, telegram, telegram-downloader, telegram-export, telegram-uploader, tui, uploader</p></details> | 1755 |
-| **[VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** |  | Rust |  |  | 1518 |
-| **[cool_fox](https://github.com/DoubleGhosty/cool_fox)** | cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV | Rust |  |  | 1278 |
+| **[forma](https://github.com/wrong-nebula/forma)** | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</p></details> | 5278 |
+| **[WSM](https://github.com/mxhm11cr/WSM)** | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ |  |  | 2250 |
+| **[Reims-Go](https://github.com/Nwflower/Reims-Go)** | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 | Go |  | <details><summary>golan...</summary><p>golang, gpu-acceleration, macos, qemu, reims-vgpu, virtual-machine, vulkan, wails, whpx, windows</p></details> | 2047 |
+| **[VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** |  | Rust |  |  | 1876 |
 | **[ebti](https://github.com/Wangdev0/ebti)** | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | TypeScript |  | <details><summary>block...</summary><p>blockchain, cli, cryptocurrency, defi, ethereum, market-data, open-source, solana, trading, typescript</p></details> | 1160 |
-| **[glsl-studies](https://github.com/gokayfem/glsl-studies)** | 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview. | GLSL |  | <details><summary>compu...</summary><p>computer-graphics, fragment-shader, glsl, procedural-generation, procedural-materials, raymarching, shaders, signed-distance-functions, volume-rendering, webgl2</p></details> | 1119 |
-| **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | VI patches for PS5 | C |  |  | 1105 |
-| **[jaxe](https://github.com/eikkapine/jaxe)** | jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0. | Rust |  |  | 1011 |
-| **[kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** |  | C |  |  | 966 |
-| **[vilauncher](https://github.com/dazacode/vilauncher)** | VILauncher: install, update and play community game projects. You bring your own game build. | Rust |  | <details><summary>game-...</summary><p>game-tools, gta, launcher, rockstar, rockstar-games, rockstargames, rust, tauri, windows</p></details> | 924 |
-| **[uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML |  |  | 797 |
-| **[openaeo](https://github.com/wespreadjam/openaeo)** |  | Python |  |  | 757 |
-| **[img-auto-parallax](https://github.com/antfu/img-auto-parallax)** | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | TypeScript |  | <details><summary>depth...</summary><p>depth-estimation, photo-gallery, vgpu, webcomponents, webgl, webgpu</p></details> | 747 |
-| **[clara](https://github.com/sherwinvishesh/clara)** | Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. | TypeScript |  | <details><summary>agile...</summary><p>agile, ai-agents, claude-code, cli, codex, coding-agents, developer-tools, git-worktree, kanban, markdown, mcp, model-context-protocol, project-management, typescript</p></details> | 744 |
-| **[ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6)** | Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf] | C |  | <details><summary>fix, ...</summary><p>fix, fpsunlocker, gta6, gta6-weather, gtavi, ps5, ps5-payload, weather</p></details> | 694 |
-| **[WSM](https://github.com/mxhm11cr/WSM)** | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ |  |  | 691 |
+| **[uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML |  |  | 1106 |
+| **[kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** |  | C |  |  | 1049 |
+| **[img-auto-parallax](https://github.com/antfu/img-auto-parallax)** | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | TypeScript |  | <details><summary>depth...</summary><p>depth-estimation, photo-gallery, vgpu, webcomponents, webgl, webgpu</p></details> | 841 |
+| **[openaeo](https://github.com/wespreadjam/openaeo)** |  | Python |  |  | 820 |
+| **[fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** | 去你妈的限速，百度网盘不限速下载！ | Go |  | <details><summary>baidu...</summary><p>baidu, baidu-api, baidu-netdisk, baidu-pan, baidunetdisk, baidupan</p></details> | 804 |
+| **[truss](https://github.com/finiteloop/truss)** | Truss is a programming language designed for agent-written software | Rust |  |  | 739 |
+| **[Lyra](https://github.com/luka0x12/Lyra)** | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python |  |  | 637 |
+| **[unprompted](https://github.com/mocasus/unprompted)** | Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. | JavaScript |  | <details><summary>acces...</summary><p>accessibility, agent-skills, ai-agents, anti-slop, antigravity, claude-code, codex, cursor, cursor-rules, design-system, design-tokens, hermes-agent, mcp-server, openclaw, shadcn-ui, tailwindcss, ui-design, wcag, web-design</p></details> | 605 |
+| **[ui-catalogue](https://github.com/Danil0v3s/ui-catalogue)** |  | HTML |  |  | 600 |
+| **[ArtexPot](https://github.com/NebuSec/ArtexPot)** | Honeypots that hack the hacking agent back | Python |  |  | 575 |
+| **[cpui](https://github.com/DEEIX-AI/cpui)** | Native desktop apps in Rust, rendered on the CPU. | Rust |  | <details><summary>cpui,...</summary><p>cpui, framework, gui, icons, immediate-mode, rust, ui</p></details> | 557 |
+| **[ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill)** | Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill | Python |  |  | 548 |
+| **[Lumine2](https://github.com/LumineResearch/Lumine2)** |  | Python |  |  | 530 |
+| **[daisy](https://github.com/nullmoth/daisy)** | Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source. | C |  |  | 528 |
+| **[Leila](https://github.com/tshadofr/Leila)** | GTA 6 on PC with one click. All the public port work merged with my own, in one launcher. | TypeScript |  | <details><summary>dlss,...</summary><p>dlss, emulation, gta-vi, gta6, launcher, rust, tauri, xbox</p></details> | 527 |
 
