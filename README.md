@@ -32,7 +32,7 @@ This project automatically tracks and curates trending repositories from GitHub 
 
 ## 📈 Latest Trending Repositories
 
-Last update: 2026-12-06
+Last update: 2026-12-07
 
 <details>
 <summary>ℹ️ How to Use This Repository</summary>
@@ -47,24 +47,24 @@ Last update: 2026-12-06
 
 | **Title** | **Description** | **Language** | **Summary** | **Tags** | **Stars Count** |
 | --- | --- | --- | --- | --- | --- |
-| **[forma](https://github.com/wrong-nebula/forma)** | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</p></details> | 10417 |
-| **[WSM](https://github.com/mxhm11cr/WSM)** | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ |  |  | 3926 |
-| **[larp](https://github.com/gamingwithhomie/larp)** | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL |  |  | 3336 |
-| **[mcpfs](https://github.com/openai/mcpfs)** | MCP Filesystem Tools | Rust |  |  | 2065 |
-| **[Lyra](https://github.com/luka0x12/Lyra)** | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python |  |  | 1665 |
-| **[uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML |  |  | 1272 |
-| **[mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. |  |  | <details><summary>ai-ap...</summary><p>ai-api, ai-models, api-gateway, artificial-intelligence, chatbot, claude, developer-tools, free-ai, free-api, free-llm, glm, gpt, institute, institute-of-technology, llm, llm-api, massachusetts-institute-of-technology, mit, openai-compatible, opencode</p></details> | 1242 |
-| **[blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. |  |  | <details><summary>ai-ag...</summary><p>ai-agents, ai-assistant, blender, blender-addon, blender-ai, blender-automation, blender-mcp, blender-plugin, blender-scripting, bpy, chatgpt, claude, gemini, llm, mcp, mcp-for-blender, mcp-server, model-context-protocol, ollama, opencode</p></details> | 1221 |
-| **[fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** | 去你妈的限速，百度网盘不限速下载！ | Go |  | <details><summary>baidu...</summary><p>baidu, baidu-api, baidu-netdisk, baidu-pan, baidunetdisk, baidupan</p></details> | 1216 |
-| **[kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** |  | C |  |  | 1189 |
-| **[ebti](https://github.com/Wangdev0/ebti)** | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | TypeScript |  | <details><summary>block...</summary><p>blockchain, cli, cryptocurrency, defi, ethereum, market-data, open-source, solana, trading, typescript</p></details> | 1162 |
-| **[keystone](https://github.com/seeARMS/keystone)** | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. | Python |  | <details><summary>ai-ke...</summary><p>ai-key, computer-vision, home-assistant, homelab, local-ai, nvr, ollama, onvif, pgvector, proxmox, security-camera, self-hosted, ubiquiti, unifi, unifi-protect, unraid</p></details> | 1125 |
-| **[MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** |  |  |  |  | 1059 |
-| **[ArtexPot](https://github.com/NebuSec/ArtexPot)** | Honeypots that hack the hacking agent back | Python |  |  | 931 |
-| **[img-auto-parallax](https://github.com/antfu/img-auto-parallax)** | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. | TypeScript |  | <details><summary>depth...</summary><p>depth-estimation, photo-gallery, vgpu, webcomponents, webgl, webgpu</p></details> | 919 |
-| **[g1-multiline-research](https://github.com/RX-003/g1-multiline-research)** | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | Python |  |  | 882 |
-| **[truss](https://github.com/finiteloop/truss)** | Truss is a programming language designed for agent-written software | Rust |  |  | 852 |
-| **[dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)** | Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules. | Python |  | <details><summary>ai-ag...</summary><p>ai-agent, dictation, telegram, whisper, windows</p></details> | 759 |
-| **[.github](https://github.com/GTA-Vl-Port-PC/.github)** | Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld. |  |  | <details><summary>cyber...</summary><p>cyberleak-launcher, game-software, grand-theft-auto, grand-theft-auto-v, gta, gta-six-pc, gta-v-windows, gta-vi-pc-hype, gta6-pc-port-windows, gtaiv, gtapc, leaked-assets</p></details> | 713 |
-| **[Lumine2](https://github.com/LumineResearch/Lumine2)** |  | Python |  |  | 673 |
+| **[forma](https://github.com/wrong-nebula/forma)** | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</p></details> | 11915 |
+| **[larp](https://github.com/larpcity/larp)** | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL |  |  | 7240 |
+| **[WSM](https://github.com/mxhm11cr/WSM)** | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ |  |  | 4713 |
+| **[mcpfs](https://github.com/openai/mcpfs)** | MCP Filesystem Tools | Rust |  |  | 2763 |
+| **[Lyra](https://github.com/luka0x12/Lyra)** | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python |  |  | 1759 |
+| **[blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. |  |  | <details><summary>ai-ag...</summary><p>ai-agents, ai-assistant, blender, blender-addon, blender-ai, blender-automation, blender-mcp, blender-plugin, blender-scripting, bpy, chatgpt, claude, gemini, llm, mcp, mcp-for-blender, mcp-server, model-context-protocol, ollama, opencode</p></details> | 1581 |
+| **[Game-Anything](https://github.com/HKUDS/Game-Anything)** | Game-Anything: Play Games. Learn Anything | JavaScript |  | <details><summary>agent...</summary><p>agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment</p></details> | 1441 |
+| **[uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML |  |  | 1328 |
+| **[keystone](https://github.com/seeARMS/keystone)** | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. | Python |  | <details><summary>ai-ke...</summary><p>ai-key, computer-vision, home-assistant, homelab, local-ai, nvr, ollama, onvif, pgvector, proxmox, security-camera, self-hosted, ubiquiti, unifi, unifi-protect, unraid</p></details> | 1235 |
+| **[pixelcore](https://github.com/xikhar/pixelcore)** | An Agent Skill for making pixel art games and animations | JavaScript |  |  | 1190 |
+| **[MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** |  |  |  |  | 1150 |
+| **[formal-papers](https://github.com/google-deepmind/formal-papers)** | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 | Lean |  |  | 1081 |
+| **[g1-multiline-research](https://github.com/RX-003/g1-multiline-research)** | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | Python |  |  | 1035 |
+| **[vibeOS](https://github.com/DimitriFourny/vibeOS)** | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. | Rust |  |  | 811 |
+| **[dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)** | Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules. | Python |  | <details><summary>ai-ag...</summary><p>ai-agent, dictation, telegram, whisper, windows</p></details> | 758 |
+| **[vphone-windows](https://github.com/atomsprout/vphone-windows)** | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. | PowerShell |  | <details><summary>arm64...</summary><p>arm64, emulator, ios, iphone, metal, qemu, reverse-engineering, tcg, virtualization, vphone, vulkan, windows</p></details> | 726 |
+| **[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** |  | C++ |  |  | 667 |
+| **[RustCord](https://github.com/VRonGitHub/RustCord)** | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. | Rust |  | <details><summary>deskt...</summary><p>desktop-app, discord, discord-client, egui, electron-alternative, lightweight, linux, macos, native-app, rust, windows</p></details> | 650 |
+| **[how-agentic](https://github.com/datawhalechina/how-agentic)** | 📚 《从零开始设计智能体》 | Python |  |  | 635 |
+| **[luci-theme-maofan](https://github.com/huladabang/luci-theme-maofan)** | MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘 | JavaScript |  |  | 591 |
 
