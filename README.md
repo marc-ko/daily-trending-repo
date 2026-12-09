@@ -32,7 +32,7 @@ This project automatically tracks and curates trending repositories from GitHub 
 
 ## 📈 Latest Trending Repositories
 
-Last update: 2026-12-08
+Last update: 2026-12-09
 
 <details>
 <summary>ℹ️ How to Use This Repository</summary>
@@ -47,24 +47,24 @@ Last update: 2026-12-08
 
 | **Title** | **Description** | **Language** | **Summary** | **Tags** | **Stars Count** |
 | --- | --- | --- | --- | --- | --- |
-| **[sculta](https://github.com/wrong-nebula/sculta)** | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3mf, ai-agents, cad, gltf, mcp, rust, step</p></details> | 13390 |
-| **[larp](https://github.com/larpcity/larp)** | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL |  |  | 10582 |
-| **[WSM](https://github.com/mxhm11cr/WSM)** | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ |  |  | 5466 |
-| **[Game-Anything](https://github.com/HKUDS/Game-Anything)** | Game-Anything: Play Games. Learn Anything | JavaScript |  | <details><summary>agent...</summary><p>agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment</p></details> | 3191 |
-| **[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** |  | C++ |  |  | 2116 |
-| **[Lyra](https://github.com/luka0x12/Lyra)** | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python |  |  | 1851 |
-| **[pixelcore](https://github.com/xikhar/pixelcore)** | An Agent Skill for making pixel art games and animations | JavaScript |  |  | 1740 |
-| **[formal-papers](https://github.com/google-deepmind/formal-papers)** | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 | Lean |  |  | 1357 |
-| **[MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** |  |  |  |  | 1214 |
-| **[vphone-windows](https://github.com/atomsprout/vphone-windows)** | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. | PowerShell |  | <details><summary>arm64...</summary><p>arm64, emulator, ios, iphone, metal, qemu, reverse-engineering, tcg, virtualization, vphone, vulkan, windows</p></details> | 1167 |
-| **[g1-multiline-research](https://github.com/RX-003/g1-multiline-research)** | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | Python |  |  | 1149 |
-| **[how-agentic](https://github.com/datawhalechina/how-agentic)** | 📚 《从零开始设计智能体》 | Python |  |  | 1104 |
-| **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** | Blender MCP, in Rust. 20x faster tool calls. | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3d-modeling, ai-agents, blender, blender-addon, claude, claude-code, gamedev, llm, mcp, mcp-server, model-context-protocol, pyo3, rendering, rust</p></details> | 893 |
-| **[vibeOS](https://github.com/DimitriFourny/vibeOS)** | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. | Rust |  |  | 887 |
-| **[nvdriver-windows](https://github.com/nvdriver/nvdriver-windows)** | The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver | Rust |  | <details><summary>drive...</summary><p>driver, gpu, no-std, nvdriver, open-source, rust, wddm, windows</p></details> | 836 |
-| **[dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)** | Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. | Python |  | <details><summary>agent...</summary><p>agent-memory, ai-agent, computer-use, desktop-automation, dictation, docker, hermes-agent, mcp, telegram, telegram-bot, whisper, windows, windows-automation</p></details> | 818 |
-| **[zword](https://github.com/sai2fast/zword)** | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | Rust |  |  | 812 |
-| **[plugin](https://github.com/BilibiliSponsorBlock/plugin)** | 小电视空降助手（Re 复活版？） | TypeScript |  |  | 721 |
-| **[RustCord](https://github.com/VRonGitHub/RustCord)** | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine. | Rust |  | <details><summary>deskt...</summary><p>desktop-app, discord, discord-client, egui, electron-alternative, lightweight, linux, macos, native-app, rust, windows</p></details> | 709 |
-| **[luci-theme-maofan](https://github.com/huladabang/luci-theme-maofan)** | MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘 | JavaScript |  |  | 705 |
+| **[larp](https://github.com/larpcity/larp)** | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL |  |  | 13244 |
+| **[Game-Anything](https://github.com/HKUDS/Game-Anything)** | Game-Anything: Play Games. Learn Anything | JavaScript |  | <details><summary>agent...</summary><p>agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment</p></details> | 4013 |
+| **[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** |  | C++ |  |  | 2548 |
+| **[awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** | Curated list of awesome Claude trading resources. | Python |  | <details><summary>algor...</summary><p>algorithmic-trading, claude</p></details> | 2519 |
+| **[pixelcore](https://github.com/xikhar/pixelcore)** | An Agent Skill for making pixel art games and animations | JavaScript |  |  | 2160 |
+| **[zword](https://github.com/sai2fast/zword)** | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | Rust |  |  | 1659 |
+| **[vphone-windows](https://github.com/atomsprout/vphone-windows)** | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. | PowerShell |  | <details><summary>arm64...</summary><p>arm64, emulator, ios, iphone, metal, qemu, reverse-engineering, tcg, virtualization, vphone, vulkan, windows</p></details> | 1450 |
+| **[formal-papers](https://github.com/google-deepmind/formal-papers)** | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 | Lean |  |  | 1434 |
+| **[how-agentic](https://github.com/datawhalechina/how-agentic)** | 📚 《从零开始设计智能体》 | Python |  |  | 1300 |
+| **[covex-neuron](https://github.com/Covex-Code/covex-neuron)** |  | Python |  |  | 1259 |
+| **[MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** |  |  |  |  | 1252 |
+| **[g1-multiline-research](https://github.com/RX-003/g1-multiline-research)** | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | Python |  |  | 1229 |
+| **[fastsh](https://github.com/QwinkleTee/fastsh)** | Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe | Rust |  |  | 1182 |
+| **[rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** | Blender MCP, in Rust. 20x faster tool calls. | Rust |  | <details><summary>3d, 3...</summary><p>3d, 3d-modeling, ai-agents, blender, blender-addon, claude, claude-code, gamedev, llm, mcp, mcp-server, model-context-protocol, pyo3, rendering, rust</p></details> | 1085 |
+| **[Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)** | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming. | Python |  |  | 1049 |
+| **[nvdriver-windows](https://github.com/nvdriver/nvdriver-windows)** | The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver | Rust |  | <details><summary>drive...</summary><p>driver, gpu, no-std, nvdriver, open-source, rust, wddm, windows</p></details> | 1012 |
+| **[meshmuse](https://github.com/liebridunin1973/meshmuse)** | AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. |  |  | <details><summary>3d-mo...</summary><p>3d-modeling, ai-3d, ai-assistant, automation, blender, blender-addon, blender-extension, creative-tools, lighting, llm, local-llm, materials, mcp, mcp-server, model-context-protocol, procedural-modeling, scene-generation, text-to-3d, windows</p></details> | 992 |
+| **[vibeOS](https://github.com/DimitriFourny/vibeOS)** | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. | Rust |  |  | 939 |
+| **[plugin](https://github.com/BilibiliSponsorBlock/plugin)** | 小电视空降助手（Re 复活版？） | TypeScript |  |  | 851 |
+| **[dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win)** | Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. | Python |  | <details><summary>agent...</summary><p>agent-memory, ai-agent, computer-use, desktop-automation, dictation, docker, hermes-agent, mcp, telegram, telegram-bot, whisper, windows, windows-automation</p></details> | 820 |
 
